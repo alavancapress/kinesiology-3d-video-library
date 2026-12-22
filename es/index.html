@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F4F1EA">
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Videoteca 3D">
+<title>Videoteca 3D · Kinesiología de los Ejercicios</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="img/icon192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="preload" as="image" href="img/hero.webp">
+<link rel="stylesheet" href="style.css?v=58ea3c">
+<style>:root{--p:#0F2A33;--p2:#0F2A33;--a:#FF7A3D;--a2:#1FA99A;--bg:#F4F1EA;--card:#ffffff;--tx:#0F2A33;--mut:#5B6B72;--ln:#E4DFD3;--ok:#1B9488;--r:18px;--onp:#ffffff;--hf:"Barlow Condensed",system-ui,sans-serif;--bf:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif}@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--p:#7FE0D4;--a:#FF8A52;--a2:#1FA99A;--bg:#0B1E25;--card:#12303A;--tx:#EEF3F2;--mut:#9FB3B8;--ln:#1E4250;--ok:#2BC0B0;--onp:#0B1E25;--sh:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.35);color-scheme:dark}}:root[data-theme=dark]{--p:#7FE0D4;--a:#FF8A52;--a2:#1FA99A;--bg:#0B1E25;--card:#12303A;--tx:#EEF3F2;--mut:#9FB3B8;--ln:#1E4250;--ok:#2BC0B0;--onp:#0B1E25;--sh:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.35);color-scheme:dark}.btn:not(.sec),.task .tk,.inst span,.steps span,.dno{color:var(--onp)}.up .btn,.up-btn{color:#1d1400}</style>
+</head>
+<body>
+<div id="welcome" class="welcome" hidden></div>
+<header class="top"><span class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></span><span class="brand">Videoteca 3D</span></header>
+<main id="view"></main>
+<nav class="tabs" aria-label="menu"><button data-tab="home" class="on"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Hoy</button><button data-tab="path"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h6.5a3.5 3.5 0 0 0 0-7h-5a3.5 3.5 0 0 1 0-7H16"/></svg>Camino</button><button data-tab="kit"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>Plan</button><button data-tab="me"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Yo</button><button data-tab="more"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M12 8v13M3 12h18M12 8S10 3 7.5 3.5 7 8 12 8zm0 0s2-5 4.5-4.5S17 8 12 8z"/></svg>Extras</button></nav>
+<div id="sheet" class="sheet" hidden></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="data.js?v=58ea3c"></script>
+<script src="app.js?v=58ea3c"></script>
+</body>
+</html>
